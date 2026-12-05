@@ -1,90 +1,29 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Kartik;Software+Developer+%26+Content+Creator;Building+Digital+Solutions+for+Creators" alt="Typing SVG" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img alt="Kartik Shingade, Pune, India. Full-stack and AI developer building AI tools and full-stack software for creators, teams, and businesses. A cat sits on a now.txt window: building HyperClip AI, shipping CodeForge and AutoFix, creating tech and dev content, studying Computer Engineering at SPPU, Pune." src="assets/hero-light.svg" width="100%" /></picture>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kartik-com&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</div>
+<a href="https://github.com/Kartik-com?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repos-dark.svg" /><img alt="Repositories" src="assets/btn-repos-light.svg" width="173" /></picture></a>
+<a href="https://github.com/Kartik-com/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img alt="Portfolio" src="assets/btn-portfolio-light.svg" width="130" /></picture></a>
+<a href="https://www.linkedin.com/in/kartik-shingade-373309249/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" width="127" /></picture></a>
+<a href="mailto:shingadekartik1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img alt="Email" src="assets/btn-email-light.svg" width="104" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-views-dark.svg" /><img alt="Profile views" src="assets/btn-views-light.svg" width="194" /></picture><img src="https://komarev.com/ghpvc/?username=Kartik-com" width="0" height="0" alt="" />
 
----
+I build practical AI tools, full-stack web apps, and creator & small-business software — and simplify tech along the way.
 
-## 🚀 About Me
+<br>
 
-💻 **Software Developer** from Maharashtra, India  
-🎨 **Content Creator** – Simplifying tech & digital for non-tech people  
-🏪 Built **billing/automation tools** for shopkeepers and small businesses  
-🌐 Working on **portfolio sites & digital systems** for photographers, makeup artists, interior designers  
-📱 Creating content on **Instagram & YouTube** about tech and business
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-head-dark.svg" /><img alt="Selected work: four things worth opening" src="assets/work-head-light.svg" width="100%" /></picture>
+<a href="https://github.com/Kartik-com/hyperclip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-hyperclip-dark.svg" /><img alt="01 HyperClip: local-first AI video clipper and virality engine." src="assets/work-hyperclip-light.svg" width="100%" /></picture></a>
+<a href="https://github.com/Kartik-com/Codeforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-codeforge-dark.svg" /><img alt="02 CodeForge: AI-driven infinite coding practice platform." src="assets/work-codeforge-light.svg" width="100%" /></picture></a>
+<a href="https://github.com/Kartik-com/autoFix-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-autofix-dark.svg" /><img alt="03 AutoFix AI: autonomous AI engineer that diagnoses and patches repos." src="assets/work-autofix-light.svg" width="100%" /></picture></a>
+<a href="https://github.com/Kartik-com/LawGPT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-lawgpt-dark.svg" /><img alt="04 LawGPT: legal practice, case, and document management system." src="assets/work-lawgpt-light.svg" width="100%" /></picture></a>
 
----
+<br>
 
-## 🛠️ Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img alt="What I build with. Languages: Python, JavaScript, TypeScript, Java. Frameworks: React, Next.js, Node.js, Express, FastAPI, Spring. Databases: PostgreSQL, MySQL, MongoDB, SQLite. Cloud and DevOps: Docker, GitHub Actions, Git, Tailwind. AI and ML: LLMs, AI Agents, RAG, OpenAI, Gemini, OpenCV. Design and Testing: Figma, Jest, Vitest." src="assets/stack-light.svg" width="100%" /></picture>
 
-### Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<br><br>
 
-### Frameworks & Tools
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<a href="mailto:shingadekartik1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" /><img alt="Let's build something. Open for cool builds, collaborations, and interesting problems; email is fastest. A small cat trots across, stops to blink, and trots on." src="assets/footer-light.svg" width="100%" /></picture></a>
 
-### Design & Content
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
+<br>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kartik-com&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-com&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik-com&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 🏆 Featured Projects
-
-### 💼 [Portfolio Website](https://github.com/Kartik-com/Portfolio)
-Responsive portfolio site for creative professionals with modern UI/UX
-
-### 🏥 [IMS - Inventory Management System](https://github.com/Kartik-com/IMS)
-Comprehensive inventory management solution for businesses
-
-### 💰 [Billing Software](https://github.com/Kartik-com/Billing-Software)
-GST-compliant billing system for Indian shopkeepers and small businesses
-
-### 📚 [SPPU Computer Engineering Practicals](https://github.com/Kartik-com/SPPU-TE-Comp-Practicals)
-Complete practical solutions for SPPU Computer Engineering curriculum
-
----
-
-## 📫 Connect with Me
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kartik-com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/kartik)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@kartik)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kartik@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</div>
+<sub>SVG layout & renderer inspired by [aahil-khan](https://github.com/aahil-khan/aahil-khan).</sub>
